@@ -28,6 +28,12 @@ loom {
 		}
 	}
 
+	runs {
+		client {
+			// Auto-load into a world named "Dev" (create it once manually first)
+			programArgs "--quickPlaySingleplayer", "Dev"
+		}
+	}
 }
 
 dependencies {
